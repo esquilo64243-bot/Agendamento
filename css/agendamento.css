@@ -1,0 +1,910 @@
+/* ============================= */
+/* RESET / BASE */
+/* ============================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(212, 175, 55, 0.22),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(255, 255, 255, 0.06),
+      transparent 30%
+    ),
+    #0b0b0f;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+
+/* ============================= */
+/* BOTÕES */
+/* ============================= */
+
+.btn-primary,
+.btn-secondary,
+.btn-submit {
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 15px 24px;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.btn-primary,
+.btn-submit {
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  color: #111;
+  box-shadow: 0 12px 35px rgba(212, 175, 55, 0.25);
+}
+
+.btn-secondary {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.btn-primary:hover,
+.btn-submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px rgba(212, 175, 55, 0.35);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: #d4af37;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 78px);
+  line-height: 0.95;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  max-width: 560px;
+  color: #b8b8c7;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+/* ============================= */
+/* CARD HERO */
+/* ============================= */
+
+.hero-card {
+  padding: 32px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+
+.card-top {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 35px;
+}
+
+.card-top span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #d4af37;
+}
+
+.hero-card h3 {
+  color: #b8b8c7;
+  margin-bottom: 8px;
+}
+
+.hero-card h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.hero-card p {
+  color: #d4af37;
+}
+
+.mini-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.mini-info div {
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.mini-info strong {
+  display: block;
+  font-size: 26px;
+}
+
+.mini-info small {
+  color: #aaa;
+}
+
+/* ============================= */
+/* SEÇÕES */
+/* ============================= */
+
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  margin-bottom: 32px;
+}
+
+.section-title span {
+  color: #d4af37;
+  font-weight: 800;
+}
+
+.section-title h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin-top: 8px;
+}
+
+/* ============================= */
+/* CATÁLOGO DE CORTES */
+/* ============================= */
+
+.search-box {
+  margin-bottom: 28px;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 520px;
+  padding: 16px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+  outline: none;
+}
+
+.catalogo-bloco {
+  margin-top: 34px;
+}
+
+.catalogo-header {
+  margin-bottom: 20px;
+}
+
+.catalogo-header h3 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.catalogo-header p {
+  color: #b8b8c7;
+}
+
+.cortes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.corte-card {
+  overflow: hidden;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: 0.3s;
+}
+
+.corte-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+.corte-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.corte-card div {
+  padding: 22px;
+}
+
+.corte-card span {
+  display: inline-block;
+  color: #111;
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.corte-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.corte-card p {
+  color: #b8b8c7;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.corte-card strong {
+  color: #d4af37;
+  font-size: 22px;
+}
+
+.famoso {
+  background: linear-gradient(
+    145deg,
+    rgba(212, 175, 55, 0.22),
+    rgba(255, 255, 255, 0.06)
+  );
+}
+
+/* ============================= */
+/* CARROSSEL DE CORTES */
+/* ============================= */
+
+.cortes-scroll {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding-bottom: 18px;
+  scroll-snap-type: x mandatory;
+}
+
+.cortes-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cortes-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+}
+
+.cortes-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  border-radius: 999px;
+}
+
+.corte-scroll-card {
+  min-width: 310px;
+  scroll-snap-align: start;
+}
+
+/* ============================= */
+/* profissionais */
+/* ============================= */
+
+.barbers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.barber-card,
+.form-box,
+.preview-box {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 26px;
+  padding: 28px;
+  transition: 0.3s;
+}
+
+.barber-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  color: #111;
+  font-weight: 900;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.barber-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.barber-card p {
+  color: #b8b8c7;
+  line-height: 1.6;
+}
+
+/* ============================= */
+/* AGENDAMENTO */
+/* ============================= */
+
+.agendamento {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 24px;
+  align-items: start;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  color: #ddd;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 16px;
+  padding: 15px 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+input:focus,
+select:focus {
+  border-color: #d4af37;
+}
+
+select option {
+  background: #111;
+}
+
+.btn-submit {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ============================= */
+/* SELECT DE SERVIÇOS */
+/* ============================= */
+
+.select-servico-area {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.select-servico-area button {
+  border: none;
+  min-height: 52px;
+  border-radius: 16px;
+  padding: 0 20px;
+  cursor: pointer;
+  font-weight: 900;
+  font-size: 15px;
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.servicos-selecionados-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lista-servicos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lista-vazia {
+  padding: 16px;
+  border-radius: 16px;
+  color: #aaa;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+}
+
+.servico-selecionado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.servico-selecionado div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.servico-selecionado span {
+  font-weight: 800;
+}
+
+.servico-selecionado small {
+  color: #d4af37;
+  font-weight: 700;
+}
+
+.btn-remover-servico {
+  border: none;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 900;
+}
+
+/* ============================= */
+/* RESUMO */
+/* ============================= */
+
+.preview-box {
+  position: sticky;
+  top: 30px;
+}
+
+.preview-box h3 {
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+.preview-item {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.preview-item span {
+  display: block;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.preview-item strong {
+  font-size: 17px;
+}
+
+.status {
+  color: #d4af37;
+}
+
+/* ============================= */
+/* RESPONSIVO */
+/* ============================= */
+
+@media (max-width: 900px) {
+  .hero,
+  .agendamento {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .cortes-grid,
+  .barbers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-box {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .input-row,
+  .select-servico-area {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    text-align: center;
+  }
+
+  .corte-scroll-card {
+    min-width: 260px;
+  }
+}
+/* ============================= */
+/* MOBILE FIRST AJUSTES FINOS */
+/* ============================= */
+
+@media (max-width: 480px) {
+  .container {
+    width: 92%;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 42px 0 55px;
+    gap: 28px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    line-height: 1;
+  }
+
+  .hero p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-card,
+  .form-box,
+  .preview-box,
+  .barber-card,
+  .corte-card {
+    border-radius: 22px;
+  }
+
+  .hero-card {
+    padding: 24px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .section-title {
+    margin-bottom: 24px;
+  }
+
+  .section-title h2 {
+    font-size: 34px;
+  }
+
+  .catalogo-header h3 {
+    font-size: 24px;
+  }
+
+  .corte-card img {
+    height: 190px;
+  }
+
+  .cortes-scroll {
+    margin-right: -4%;
+    padding-right: 4%;
+  }
+
+  .corte-scroll-card {
+    min-width: 82%;
+  }
+
+  .barbers-grid {
+    gap: 16px;
+  }
+
+  .agendamento {
+    gap: 18px;
+  }
+
+  .form-box,
+  .preview-box {
+    padding: 22px;
+  }
+
+  input,
+  select {
+    min-height: 52px;
+    font-size: 16px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-submit,
+  .select-servico-area button {
+    width: 100%;
+    min-height: 52px;
+    font-size: 16px;
+  }
+
+  .servico-selecionado {
+    align-items: flex-start;
+  }
+
+  .preview-box {
+    margin-bottom: 30px;
+  }
+}
+.item-resumo-servico {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.item-resumo-servico span {
+  color: #fff;
+}
+
+.item-resumo-servico strong {
+  color: #d4af37;
+}
+
+.total-box {
+  margin-top: 10px;
+}
+
+.total-box strong {
+  font-size: 28px;
+  color: #d4af37;
+}
+
+/* ============================= */
+/* MODAL AGENDAMENTO */
+/* ============================= */
+
+.modal-agendamento {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.modal-agendamento.ativo {
+  display: flex;
+}
+
+.modal-card {
+  width: min(480px, 100%);
+  position: relative;
+  padding: 28px;
+  border-radius: 28px;
+  background: #111118;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.55);
+  animation: modalEntrada 0.3s ease;
+}
+
+@keyframes modalEntrada {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 22px;
+}
+
+.modal-badge {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: #111;
+  background: linear-gradient(135deg, #d4af37, #f8e38c);
+  font-weight: 900;
+}
+
+.modal-card h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.modal-subtitle {
+  color: #b8b8c7;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.modal-resumo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.modal-resumo div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-resumo span {
+  color: #999;
+}
+
+.modal-resumo strong {
+  color: #fff;
+  text-align: right;
+}
+
+#modalValor {
+  color: #d4af37;
+  font-size: 20px;
+}
+
+@media (max-width: 480px) {
+  .modal-card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+  .modal-card h2 {
+    font-size: 25px;
+  }
+
+  .modal-resumo div {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .modal-resumo strong {
+    text-align: left;
+  }
+}
+
+/* ============================= */
+/* AJUSTE SERVIÇOS / profissionais MOBILE */
+/* ============================= */
+
+@media (max-width: 480px) {
+  @media (max-width: 480px) {
+    .select-servico-area {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .select-servico-area button {
+      width: 100%;
+      height: 52px;
+      min-height: 52px;
+      border-radius: 16px;
+    }
+  }
+
+  .barbers-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 14px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .barber-card {
+    min-width: 78%;
+    padding: 22px;
+    scroll-snap-align: start;
+  }
+
+  .barber-card:hover {
+    transform: none;
+  }
+
+  .avatar {
+    width: 58px;
+    height: 58px;
+    font-size: 23px;
+    margin-bottom: 14px;
+  }
+
+  .barber-card h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+  }
+
+  .barber-card p {
+    font-size: 15px;
+    margin-bottom: 0;
+  }
+}

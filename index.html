@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberPro | Agendamento</title>
+
+    <link rel="stylesheet" href="./css/agendamento.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="badge">Sistema de Agendamento</span>
+
+          <h1>Agende seu corte com praticidade</h1>
+
+          <p>
+            Escolha o serviço, o barbeiro, o melhor horário e confirme seu
+            agendamento em poucos segundos.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#agendamento" class="btn-primary">Agendar agora</a>
+            <a href="#servicos" class="btn-secondary">Ver serviços</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <h3>Próximo horário disponível</h3>
+          <h2>Hoje às 15:30</h2>
+          <p>Com Richard • Corte + Barba</p>
+
+          <div class="mini-info">
+            <div>
+              <strong>4.9</strong>
+              <small>Avaliação</small>
+            </div>
+            <div>
+              <strong>+850</strong>
+              <small>Clientes</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cortes">
+        <div class="section-title">
+          <span>Catálogo</span>
+          <h2>Escolha seu corte</h2>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="Pesquisar corte, barba ou estilo..."
+          />
+        </div>
+
+        <div class="catalogo-bloco">
+          <div class="catalogo-header">
+            <h3>Cortes mais frequentes</h3>
+            <p>Os estilos mais pedidos pelos clientes.</p>
+          </div>
+
+          <div class="cortes-grid">
+            <div class="corte-card famoso">
+              <img
+                src="./img/corte-degrade-americano.jfif"
+                alt="Degradê americano"
+              />
+              <div>
+                <span>Mais pedido</span>
+                <h3>Degradê Americano</h3>
+                <p>Corte moderno, alinhado e muito usado no dia a dia.</p>
+                <strong>R$ 35,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card">
+              <img src="./img/corte-social.jfif" alt="Corte social" />
+              <div>
+                <span>Clássico</span>
+                <h3>Social</h3>
+                <p>Discreto, elegante e ideal para trabalho ou eventos.</p>
+                <strong>R$ 35,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card">
+              <img src="./img/padrão-militar.jfif" alt="Corte militar" />
+              <div>
+                <span>Prático</span>
+                <h3>Padrão Militar</h3>
+                <p>Corte baixo, limpo, alinhado e fácil de manter.</p>
+                <strong>R$ 30,00</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalogo-bloco">
+          <div class="catalogo-header">
+            <h3>Outros cortes</h3>
+            <p>Explore mais estilos disponíveis na barbearia.</p>
+          </div>
+
+          <div class="cortes-scroll">
+            <div class="corte-card corte-scroll-card">
+              <img src="./img/corte-mullet.jfif" alt="Mullet" />
+              <div>
+                <h3>Mullet</h3>
+                <p>Laterais baixas com volume atrás.</p>
+                <strong>R$ 40,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card corte-scroll-card">
+              <img src="./img/barba-italiana.jfif" alt="Barba italiana" />
+              <div>
+                <h3>Barba Italiana</h3>
+                <p>Barba desenhada e bem finalizada.</p>
+                <strong>R$ 30,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card corte-scroll-card">
+              <img src="./img/sombrancelha.jfif" alt="Sobrancelha" />
+              <div>
+                <h3>Sobrancelha</h3>
+                <p>Limpeza e alinhamento do olhar.</p>
+                <strong>R$ 15,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card corte-scroll-card">
+              <img src="./img/navalhado.jfif" alt="Navalhado" />
+              <div>
+                <h3>Navalhado</h3>
+                <p>Acabamento com navalha no corte.</p>
+                <strong>R$ 10,00</strong>
+              </div>
+            </div>
+
+            <div class="corte-card corte-scroll-card">
+              <img src="./img/pezinho.jfif" alt="Pezinho" />
+              <div>
+                <h3>Pezinho</h3>
+                <p>Acabamento na nuca e laterais.</p>
+                <strong>R$ 10,00</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <span>Equipe</span>
+          <h2>Escolha seu barbeiro</h2>
+        </div>
+
+        <div class="barbers-grid">
+          <div class="barber-card">
+            <div class="avatar">R</div>
+            <h3>Richard</h3>
+            <p>Especialista em degradê</p>
+          </div>
+
+          <div class="barber-card">
+            <div class="avatar">L</div>
+            <h3>Lucas</h3>
+            <p>Cortes sociais e barba</p>
+          </div>
+
+          <div class="barber-card">
+            <div class="avatar">M</div>
+            <h3>Marcos</h3>
+            <p>Navalhado e freestyle</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section agendamento" id="agendamento">
+        <div class="form-box">
+          <div class="section-title">
+            <span>Agendamento</span>
+            <h2>Reserve seu horário</h2>
+          </div>
+
+          <form>
+            <div class="input-group">
+              <label>Nome completo</label>
+              <input
+                id="nomeCliente"
+                type="text"
+                placeholder="Digite seu nome"
+              />
+            </div>
+
+            <div class="input-group">
+              <label>WhatsApp</label>
+              <input
+                id="telefoneCliente"
+                type="tel"
+                placeholder="(00) 00000-0000"
+              />
+            </div>
+            <div class="input-group">
+              <label>Adicionar serviço</label>
+
+              <div class="select-servico-area">
+                <select id="selectServico">
+                  <option value="">Carregando serviços...</option>
+                </select>
+
+                <button type="button" id="btnAdicionarServico">
+                  Adicionar
+                </button>
+              </div>
+            </div>
+
+            <div class="servicos-selecionados-box">
+              <label>Serviços selecionados</label>
+
+              <div id="listaServicosSelecionados" class="lista-servicos">
+                <p class="lista-vazia">Nenhum serviço selecionado ainda.</p>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label>Barbeiro</label>
+              <select id="profissionalSelecionado">
+                <option value="">Carregando...</option>
+              </select>
+            </div>
+
+            <div class="input-row">
+              <div class="input-group">
+                <label>Data</label>
+                <input id="dataAgendamento" type="date" />
+              </div>
+
+              <div class="input-group">
+                <label>Horário</label>
+                <select id="horarioAgendamento">
+                  <option value="">Selecione</option>
+                  <option>09:00</option>
+                  <option>10:30</option>
+                  <option>13:30</option>
+                  <option>15:30</option>
+                  <option>17:00</option>
+                </select>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="btn-submit"
+              id="btnConfirmarAgendamento"
+            >
+              Confirmar agendamento
+            </button>
+          </form>
+        </div>
+
+        <div class="preview-box">
+          <h3>Resumo</h3>
+
+          <div class="preview-item">
+            <span>Cliente</span>
+            <strong id="resumoCliente">Seu nome aqui</strong>
+          </div>
+
+          <div class="preview-item">
+            <span>WhatsApp</span>
+            <strong id="resumoTelefone">Não informado</strong>
+          </div>
+
+          <div class="preview-item">
+            <span>Barbeiro</span>
+            <strong id="resumoProfissional">Richard</strong>
+          </div>
+
+          <div class="preview-item">
+            <span>Data e horário</span>
+            <strong id="resumoDataHorario">Não selecionado</strong>
+          </div>
+
+          <div class="preview-item">
+            <span>Serviços</span>
+            <div id="resumoListaServicos">
+              <p>Nenhum serviço selecionado</p>
+            </div>
+          </div>
+
+          <div class="preview-item total-box">
+            <span>Total</span>
+            <strong id="resumoTotal">R$ 0,00</strong>
+          </div>
+
+          <div class="preview-item">
+            <span>Status</span>
+            <strong class="status">Aguardando confirmação</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal-agendamento" id="modalAgendamento">
+        <div class="modal-card">
+          <button type="button" class="modal-close" id="btnFecharModal">
+            ×
+          </button>
+
+          <span class="modal-badge">Agendado com sucesso</span>
+
+          <h2>Seu horário foi reservado</h2>
+          <p class="modal-subtitle">
+            Confira abaixo os detalhes do seu agendamento.
+          </p>
+
+          <div class="modal-resumo">
+            <div>
+              <span>Data</span>
+              <strong id="modalData">--</strong>
+            </div>
+
+            <div>
+              <span>Hora</span>
+              <strong id="modalHora">--</strong>
+            </div>
+
+            <div>
+              <span>Barbeiro</span>
+              <strong id="modalProfissional">--</strong>
+            </div>
+
+            <div>
+              <span>Serviços</span>
+              <strong id="modalServicos">--</strong>
+            </div>
+
+            <div>
+              <span>Valor</span>
+              <strong id="modalValor">R$ 0,00</strong>
+            </div>
+
+            <div>
+              <span>Endereço</span>
+              <strong>Av. Silva Paes, 350 - Centro, Rio Grande/RS</strong>
+            </div>
+          </div>
+
+          <button type="button" class="btn-submit" id="btnOkModal">
+            Ok, entendi
+          </button>
+        </div>
+      </div>
+    </main>
+    <script src="./js/config.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./js/supabase.js"></script>
+
+    <script src="./js/agendamento.js"></script>
+  </body>
+</html>
